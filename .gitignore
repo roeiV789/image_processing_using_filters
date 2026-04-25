@@ -1,0 +1,5 @@
+*
+!/image_results/
+!/image_results/*
+!/convolution_variants.py
+!/.gitignore
