@@ -2,4 +2,5 @@
 !/image_results/
 !/image_results/*
 !/convolution_variants.py
+!/claude_code_visualizer.py
 !/.gitignore
